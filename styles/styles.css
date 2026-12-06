@@ -3,10 +3,10 @@
     --mbg: #303030;  /* html main bg */
     --shadow: 0rem 0rem 1rem 0.3rem #0f0f0f;/* divs shadow for visibility */
     --link: #cdd400;   /* color for clickable links */
-    --p_color: rgb(255, 255, 255); 
-    --a_color: #c2c2c2;
+    --p_color: rgb(221, 221, 221); 
+    --a_color: #525252;
     --contrast_color: black;
-    --title_color:rgb(255, 255, 255);
+    --title_color:rgb(221, 221, 221);
 }
 
 @media only screen and (min-width: 1400px) {
@@ -281,9 +281,9 @@ a {
 .header {
     margin-bottom: 0rem;
     background-color: var(--bg);
-    border: solid var(--contrast_color) 0.4rem;
-    box-shadow: inset 0 0 2.5rem 0.1rem var(--mbg), 0 0 2.5rem 0.1rem var(--bg);
-}
+    /*border: double var(--contrast_color) 0.6rem;
+    box-shadow: inset 0 0 4rem 0rem var(--mbg), 0 0 2.5rem 0.1rem var(--bg);
+*/}
 
 .jakims {
     font-size: 5rem;
@@ -348,7 +348,7 @@ a {
     position: absolute;
     top:0;
     left:0;
-    box-shadow: 0 0 0.5rem 0.1rem rgba(118, 118, 118, 0.646);
+    box-shadow: 0 0 0.5rem 0rem var(--mbg);
     z-index: -1;
 }
 
